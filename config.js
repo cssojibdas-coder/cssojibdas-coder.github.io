@@ -6,5 +6,5 @@ window.PORTFOLIO_CONFIG = {
   linkedin: "https://www.linkedin.com/in/subol-kumar-sojib-09a226446/",
   whatsapp: "8801315129225",
   telegram: "@ItsSojibDas",
-  photo: "assets/sojib-profile.png"
+  photo: "assets/sojib-profile.webp"
 };

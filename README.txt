@@ -1,20 +1,29 @@
-SOJIB DAS — BARUD PROFESSIONAL PORTFOLIO (GITHUB PAGES)
+SOJIB DAS | BARUD — PORTFOLIO (GITHUB PAGES READY)
 
-UPLOAD / UPDATE:
-1. Extract this ZIP on your computer.
-2. Open https://github.com/cssojibdas-coder/cssojibdas-coder.github.io
-3. Choose Add file > Upload files.
-4. Upload/drag the CONTENTS of this ZIP into the repository root.
-5. GitHub will ask to replace existing files. Commit the changes to main.
-6. Wait for the GitHub Pages deployment, then refresh https://cssojibdas-coder.github.io/
+FILES
+- index.html       Main portfolio page
+- style.css        Responsive styles
+- script.js        Lightweight navigation and contact-link setup
+- config.js        Public profile/contact details
+- assets/          Optimized WebP images
 
-The assets folder must stay beside index.html. Do not upload the ZIP itself.
-This is a static site and does not need your VPS to remain online.
+PUBLISH ON GITHUB PAGES
+1. Extract this ZIP.
+2. Upload all files and the assets folder to the ROOT of your GitHub repository.
+3. Commit the changes.
+4. In GitHub: Settings > Pages > Deploy from a branch > main > /(root).
+5. Wait for GitHub Pages to finish publishing.
 
-EDIT CONTACT DETAILS:
-Edit config.js before uploading if your email, LinkedIn, WhatsApp or Telegram details need changes.
+PERFORMANCE NOTES
+- Images use compressed WebP and lazy loading for project previews.
+- External Google Fonts, heavy grain filters, continuous orbit/marquee effects,
+  repeated typing timers and scroll-reveal observers have been removed.
+- This is a static website. It does not connect to a VPS or expose a VPS IP.
 
-ACCURACY:
-The portfolio reflects details supplied by the site owner: 7 years of experience, Barud, freelance platform experience, development, automation, SEO, ads campaigns and CPA marketing. Review all claims and contact links before publishing.
-Automation is described for authorized accounts, permitted data and platform-compliant workflows.
-Fiverr and Upwork are named as platforms; no affiliation or endorsement is implied.
+EDIT CONTACT DETAILS
+Edit config.js. Only publish contact information you want to show publicly.
+
+PROJECT PREVIEW NOTE
+Project images are cropped/optimized from the supplied screenshots. Since some
+source screenshots were already soft/blurred, image processing cannot restore
+text detail that was not present in the originals.
