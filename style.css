@@ -8,7 +8,7 @@ body{font-family:Arial,Helvetica,sans-serif}
 .header{backdrop-filter:none;-webkit-backdrop-filter:none;background:#050807}
 .noise{display:none}
 .orbit{display:none;animation:none}
-.pulse,.status i,.cursor{animation:none;box-shadow:none}
+.pulse,.status i{animation:none;box-shadow:none}
 .marquee-track{animation:none;width:auto;flex-wrap:wrap;justify-content:center;white-space:normal}
 .reveal,.reveal.visible{opacity:1;transform:none;transition:none}
 .work-grid{align-items:stretch;gap:18px}
@@ -27,3 +27,7 @@ body{font-family:Arial,Helvetica,sans-serif}
 .photo-frame img{filter:none}
 @media(max-width:650px){.work-wide{grid-column:auto;flex-direction:column;align-items:stretch}.work-wide img{width:100%;height:330px;flex-basis:auto}.work-card img{height:340px;padding:12px}.marquee-track{justify-content:flex-start;gap:12px 18px;padding:0 18px}.header{background:#050807}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Lightweight terminal typing cursor */
+.cursor{animation:blink 1s steps(2,start) infinite!important}
+@keyframes blink{to{visibility:hidden}}
