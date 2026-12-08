@@ -1,26 +1,20 @@
-SOJIB DAS — GITHUB PAGES FREE WEBSITE
+SOJIB DAS — BARUD PROFESSIONAL PORTFOLIO (GITHUB PAGES)
 
-This package is prepared for GitHub Pages. It contains a static HTML/CSS/JavaScript portfolio.
-It does NOT require a VPS to keep the website online, and it contains no VPS IP address.
+UPLOAD / UPDATE:
+1. Extract this ZIP on your computer.
+2. Open https://github.com/cssojibdas-coder/cssojibdas-coder.github.io
+3. Choose Add file > Upload files.
+4. Upload/drag the CONTENTS of this ZIP into the repository root.
+5. GitHub will ask to replace existing files. Commit the changes to main.
+6. Wait for the GitHub Pages deployment, then refresh https://cssojibdas-coder.github.io/
 
-PUBLISH:
-1. Open your public repository: cssojibdas-coder.github.io
-2. Upload the CONTENTS of this ZIP to the repository root (not the ZIP file itself).
-3. Make sure index.html is directly in the repository root.
-4. Commit the files to the main branch.
-5. Open Settings > Pages.
-6. Choose Deploy from a branch, select main and /(root), then Save.
-7. Your site URL will be https://cssojibdas-coder.github.io/
+The assets folder must stay beside index.html. Do not upload the ZIP itself.
+This is a static site and does not need your VPS to remain online.
 
-IMPORTANT:
-- GitHub Pages serves this static portfolio independently of your VPS.
-- The portfolio files in this package do not contain a backend that needs the VPS.
-- If you later add a backend/API hosted on your VPS and want to hide its public IP,
-  a free Cloudflare Quick Tunnel can expose it through a temporary trycloudflare.com
-  URL. That URL changes when the tunnel is restarted and has no uptime guarantee.
-- A stable custom hostname for a permanent Cloudflare Tunnel normally requires a domain.
-- Do not put passwords, API keys, server credentials, or private telecom data in this public repo.
+EDIT CONTACT DETAILS:
+Edit config.js before uploading if your email, LinkedIn, WhatsApp or Telegram details need changes.
 
-CONTACT SETTINGS:
-Edit config.js to update public contact details and profile photo path.
-admin.html only generates a config.js file locally; it is not an online secure admin panel.
+ACCURACY:
+The portfolio reflects details supplied by the site owner: 7 years of experience, Barud, freelance platform experience, development, automation, SEO, ads campaigns and CPA marketing. Review all claims and contact links before publishing.
+Automation is described for authorized accounts, permitted data and platform-compliant workflows.
+Fiverr and Upwork are named as platforms; no affiliation or endorsement is implied.
